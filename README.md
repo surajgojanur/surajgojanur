@@ -19,7 +19,7 @@
 
 - 🔥 Building **SentinelSystem**  
   → AI-powered workforce + governance platform  
-- 🧪 Contributing to **Checkstyle (GSoC)**  
+- 🧪 Contributing to **Checkstyle **  
 - 🤖 Integrating **AI security datasets into production systems**
 
 ---
