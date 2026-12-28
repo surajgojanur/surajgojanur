@@ -54,7 +54,7 @@
 ## 📫 Reach Me
 
 - 📧 surajgojanur@gmail.com  
-- 🌐 Portfolio: https://suraj-portfolio-360.netlify.app/
+- 🌐 Portfolio: https://my-second-portfolio-neon.vercel.app/
 
 ---
 
